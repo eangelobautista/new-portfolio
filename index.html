@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BEAR.</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230a0a0f'/><text x='50' y='68' font-family='Georgia,serif' font-size='52' font-weight='700' fill='%23c8ff57' text-anchor='middle'>B</text></svg>"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">BEAR<span class="dot">.</span></span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#work" onclick="closeMobile()">Work</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#certificates" onclick="closeMobile()">Certificates</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag fade-up">Available for work ✦</p>
+      <h1 class="hero-title fade-up delay-1">
+        Hi, I'm <em>Edwin Angelo R. Bautista</em><br/>
+        I build things<br/>
+        for the web.
+      </h1>
+      <p class="hero-sub fade-up delay-2">
+        Full-stack developer & creative technologist based in Manila.
+        I craft digital experiences that are fast, accessible, and beautiful.
+      </p>
+      <div class="hero-btns fade-up delay-3">
+        <a href="#work" class="btn btn-primary">See My Work</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <div class="about-img">
+            <div class="img-placeholder">YOUR<br/>PHOTO</div>
+          </div>
+
+        </div>
+        <div class="about-text">
+          <p class="section-label">— About Me</p>
+          <h2>Turning ideas into<br/><em>digital realities</em></h2>
+          <p>
+            I'm a passionate developer who loves bridging the gap between design
+            and technology. My work focuses on creating seamless user experiences
+            with clean, maintainable code.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring new frameworks, contributing
+            to open-source, or sipping coffee while sketching out the next big idea.
+          </p>
+          <a href="#" class="btn btn-primary" download>Download CV ↓</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work section" id="work">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">— Featured Projects</p>
+        <h2>Selected <em>Work</em></h2>
+        <p class="section-desc">A few things I've built — hover to explore.</p>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card featured-card" data-num="01">
+          <span class="feat-label">★ Featured</span>
+          <div class="project-img" style="background:linear-gradient(135deg,#0d2137,#1a5276)">
+            <span class="project-emoji">📅</span>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span>
+            </div>
+            <h3>Schedule System</h3>
+            <p>A web-based scheduling platform for managing class schedules and review sessions, with an interactive calendar where users can create, track, and organize events and study plans.</p>
+            <div class="project-links">
+              <a href="https://schedule-system.page.gd" target="_blank" rel="noopener">Live Site ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-num="02">
+          <div class="project-img" style="background:linear-gradient(135deg,#0f3460,#533483)">
+            <span class="project-emoji">📊</span>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Next.js</span><span>Tailwind</span><span>Supabase</span>
+            </div>
+            <h3>Analytics Dashboard</h3>
+            <p>Real-time data visualization dashboard with charts, filters, and role-based access control.</p>
+            <div class="project-links">
+              <a href="#">Live Site ↗</a>
+              <a href="#">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-num="03">
+          <div class="project-img" style="background:linear-gradient(135deg,#1b4332,#40916c)">
+            <span class="project-emoji">🤖</span>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Python</span><span>FastAPI</span><span>OpenAI</span>
+            </div>
+            <h3>AI Chat Assistant</h3>
+            <p>Intelligent chatbot with memory, file uploads, and multi-model support. Built with FastAPI backend.</p>
+            <div class="project-links">
+              <a href="#">Live Site ↗</a>
+              <a href="#">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-num="04">
+          <div class="project-img" style="background:linear-gradient(135deg,#7b2d8b,#c2185b)">
+            <span class="project-emoji">🎨</span>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Vue.js</span><span>Three.js</span><span>GSAP</span>
+            </div>
+            <h3>Creative Agency Site</h3>
+            <p>Immersive 3D agency website with scroll animations, WebGL effects, and a CMS-driven blog.</p>
+            <div class="project-links">
+              <a href="#">Live Site ↗</a>
+              <a href="#">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">— My Toolkit</p>
+        <h2>Skills &amp; <em>Technologies</em></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Frontend</h4>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Backend</h4>
+          <div class="skill-tags">
+            <span>Node.js</span><span>Python</span>
+            <span>Java</span><span>PHP</span><span>C#</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Tools & DevOps</h4>
+          <div class="skill-tags">
+            <span>Git</span><span>Vercel</span><span>Figma</span>
+            <span>Firebase</span><span>VsCode</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section class="certificates section" id="certificates">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label">— Credentials</p>
+        <h2>Certificates &amp; <em>Achievements</em></h2>
+      </div>
+      <div class="cert-grid">
+
+  <div class="cert-card">
+    <div class="cert-icon">🏅</div>
+    <div class="cert-info">
+      <span class="cert-issuer">Certificate</span>
+      <h3>Introduction to PHP</h3>
+      <span class="cert-date">May 2026</span>
+    </div>
+    <a href="certificates/php.pdf" class="cert-link" target="_blank" rel="noopener">View ↗</a>
+  </div>
+
+  <div class="cert-card">
+    <div class="cert-icon">🏅</div>
+    <div class="cert-info">
+      <span class="cert-issuer">Certificate</span>
+      <h3>Introduction to HTML</h3>
+      <span class="cert-date">May 2026</span>
+    </div>
+    <a href="certificates/html.pdf" class="cert-link" target="_blank" rel="noopener">View ↗</a>
+  </div>
+
+  <div class="cert-card">
+    <div class="cert-icon">🏅</div>
+    <div class="cert-info">
+      <span class="cert-issuer">Certificate</span>
+      <h3>Programming with Python 3.X</h3>
+      <span class="cert-date">May 2026</span>
+    </div>
+    <a href="certificates/python.pdf" class="cert-link" target="_blank" rel="noopener">View ↗</a>
+  </div>
+
+  <div class="cert-card">
+    <div class="cert-icon">🏅</div>
+    <div class="cert-info">
+      <span class="cert-issuer">Certificate</span>
+      <h3>Java Programming for Beginners</h3>
+      <span class="cert-date">May 2026</span>
+    </div>
+    <a href="certificates/java.pdf" class="cert-link" target="_blank" rel="noopener">View ↗</a>
+  </div>
+
+  <div class="cert-card">
+    <div class="cert-icon">🏅</div>
+    <div class="cert-info">
+      <span class="cert-issuer">Certificate</span>
+      <h3>Introduction to Java Spring Framework 101</h3>
+      <span class="cert-date">May 2026</span>
+    </div>
+    <a href="certificates/java-spring.pdf" class="cert-link" target="_blank" rel="noopener">View ↗</a>
+  </div>
+
+  <div class="cert-card">
+    <div class="cert-icon">🏅</div>
+    <div class="cert-info">
+      <span class="cert-issuer">Certificate</span>
+      <h3>Introduction to CSS</h3>
+      <span class="cert-date">May 2026</span>
+    </div>
+    <a href="certificates/css.pdf" class="cert-link" target="_blank" rel="noopener">View ↗</a>
+  </div>
+
+</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <span class="nav-logo">BEAR<span class="dot">.</span></span>
+      <p>Designed & built by <strong>ANGELO BAUTISTA</strong> © 2025</p>
+      <p class="footer-sub">Made with ☕ and a lot of CSS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
